@@ -45,7 +45,7 @@ src/
     ├── Hero.tsx
     ├── Problem.tsx
     ├── Features.tsx
-    ├── RegistrationForm.tsx
+    ├── RegisterCTA.tsx
     └── Footer.tsx
 ```
 

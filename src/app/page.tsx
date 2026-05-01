@@ -2,7 +2,7 @@ import Hero from "@/components/Hero";
 import Problem from "@/components/Problem";
 import Features from "@/components/Features";
 import Testimonials from "@/components/Testimonials";
-import RegistrationForm from "@/components/RegistrationForm";
+import RegisterCTA from "@/components/RegisterCTA";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -12,7 +12,7 @@ export default function Home() {
       <Problem />
       <Features />
       <Testimonials />
-      <RegistrationForm />
+      <RegisterCTA />
       <Footer />
     </main>
   );
